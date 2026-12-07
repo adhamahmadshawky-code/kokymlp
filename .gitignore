@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Test output (the committed test-shots/ and test-shots-game/ folders are
+# deliberate screenshots; SHOT_DIR can send a run somewhere else)
+test-output/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
