@@ -1,10 +1,12 @@
 {
   "name": "koky",
   "version": "1.0.0",
-  "description": "",
+  "description": "Koka's Little Pony World - a tiny magical pony playground (single page, no build step).",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/smoke.mjs && node test/game.mjs",
+    "test:smoke": "node test/smoke.mjs",
+    "test:game": "node test/game.mjs"
   },
   "keywords": [],
   "author": "",
