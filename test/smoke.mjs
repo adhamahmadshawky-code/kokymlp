@@ -1,9 +1,12 @@
 /* smoke test — plays through every scene/interaction, checks for errors */
 import puppeteer from 'puppeteer';
 import fs from 'node:fs';
+import { fileURLToPath } from 'node:url';
 
-const BASE = 'file:///C:/Users/TB/Downloads/koky/index.html';
-const OUT = 'C:/Users/TB/Downloads/koky/test-shots';
+const BASE = new URL('../index.html', import.meta.url).href;
+const OUT = process.env.SHOT_DIR
+  ? process.env.SHOT_DIR
+  : fileURLToPath(new URL('../test-shots/', import.meta.url)).replace(/[\/]+$/, '');
 fs.mkdirSync(OUT, { recursive: true });
 
 const errors = [];
